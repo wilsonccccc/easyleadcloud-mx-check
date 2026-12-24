@@ -1,0 +1,34 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "easyleadcloud-mx-check"
+version = "1.0.0"
+description = "Zero-dependency CLI & Python library to verify DNS MX, SPF, and DMARC records before sending cold email. Built by EasyLeadCloud."
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.9"
+authors = [{ name = "EasyLeadCloud", email = "support@easyleadcloud.com" }]
+keywords = ["mx", "email-verification", "dns", "spf", "dmarc", "deliverability", "b2b", "cold-email"]
+classifiers = [
+  "Development Status :: 5 - Production/Stable",
+  "Environment :: Console",
+  "Intended Audience :: Developers",
+  "License :: OSI Approved :: MIT License",
+  "Programming Language :: Python :: 3",
+  "Topic :: Communications :: Email",
+  "Topic :: Internet :: Name Service (DNS)",
+]
+
+[project.urls]
+Homepage = "https://easyleadcloud.com/tools/mx-email-checker"
+Website = "https://easyleadcloud.com/"
+Repository = "https://github.com/zestifym1771-sketch/easyleadcloud-mx-check"
+Issues = "https://github.com/zestifym1771-sketch/easyleadcloud-mx-check/issues"
+
+[project.scripts]
+elc-mx-check = "easyleadcloud_mx_check.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["python"]

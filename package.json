@@ -1,0 +1,50 @@
+{
+  "name": "easyleadcloud-mx-check",
+  "version": "1.0.0",
+  "description": "Zero-dependency CLI & MCP server to verify DNS MX, SPF, and DMARC records before sending outbound emails. Built by EasyLeadCloud.",
+  "type": "module",
+  "license": "MIT",
+  "homepage": "https://easyleadcloud.com/tools/mx-email-checker",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/zestifym1771-sketch/easyleadcloud-mx-check.git"
+  },
+  "bugs": {
+    "url": "https://github.com/zestifym1771-sketch/easyleadcloud-mx-check/issues"
+  },
+  "bin": {
+    "elc-mx-check": "./bin/cli.mjs",
+    "easyleadcloud-mx-check": "./bin/cli.mjs",
+    "easyleadcloud-mx-mcp": "./bin/mcp.mjs"
+  },
+  "exports": {
+    ".": "./src/checker.mjs"
+  },
+  "files": [
+    "bin",
+    "src",
+    "README.md",
+    "LICENSE"
+  ],
+  "keywords": [
+    "mx",
+    "email-verification",
+    "dns",
+    "spf",
+    "dmarc",
+    "deliverability",
+    "cold-email",
+    "mcp",
+    "mcp-server",
+    "cli",
+    "b2b",
+    "easyleadcloud"
+  ],
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "test": "node --test test/checker.test.mjs",
+    "mcp": "node ./bin/mcp.mjs"
+  }
+}

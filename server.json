@@ -1,0 +1,28 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-07-09/server.schema.json",
+  "name": "io.github.zestifym1771-sketch/mx-check",
+  "description": "Zero-dependency MCP server to verify DNS MX, SPF, and DMARC records for domains and email addresses.",
+  "status": "active",
+  "repository": {
+    "url": "https://github.com/zestifym1771-sketch/easyleadcloud-mx-check",
+    "source": "github"
+  },
+  "version": "1.0.0",
+  "packages": [
+    {
+      "registry_type": "npm",
+      "registry_base_url": "https://registry.npmjs.org",
+      "identifier": "easyleadcloud-mx-check",
+      "version": "1.0.0",
+      "transport": {
+        "type": "stdio"
+      },
+      "package_arguments": [
+        {
+          "type": "positional",
+          "value": "easyleadcloud-mx-mcp"
+        }
+      ]
+    }
+  ]
+}
