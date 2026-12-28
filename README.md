@@ -8,19 +8,19 @@ Prefer a browser UI with zero install? Use the free **[EasyLeadCloud MX Email Ch
 
 ```bash
 # Check one domain or email address
-npx easyleadcloud-mx-check easyleadcloud.com
+npx -y github:zestifym1771-sketch/easyleadcloud-mx-check easyleadcloud.com
 
 # Structured JSON output
-npx easyleadcloud-mx-check hello@example.com --json
+npx -y github:zestifym1771-sketch/easyleadcloud-mx-check hello@example.com --json
 
 # Check a list from a file
-npx easyleadcloud-mx-check --file domains.txt
+npx -y github:zestifym1771-sketch/easyleadcloud-mx-check --file domains.txt
 ```
 
 ## Quick Start (Python / pip — zero dependencies)
 
 ```bash
-pip install easyleadcloud-mx-check
+pip install git+https://github.com/zestifym1771-sketch/easyleadcloud-mx-check.git
 elc-mx-check easyleadcloud.com --json
 ```
 
@@ -35,7 +35,7 @@ Add this to your MCP client config:
   "mcpServers": {
     "easyleadcloud-mx-check": {
       "command": "npx",
-      "args": ["-y", "--package=easyleadcloud-mx-check", "easyleadcloud-mx-mcp"]
+      "args": ["-y", "--package=github:zestifym1771-sketch/easyleadcloud-mx-check", "easyleadcloud-mx-mcp"]
     }
   }
 }
